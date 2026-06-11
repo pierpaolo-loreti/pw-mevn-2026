@@ -143,7 +143,8 @@ h1 {
 }
 
 button,
-input {
+input,
+textarea {
   border: 1px solid #cbd5e1;
   border-radius: 8px;
   font: inherit;
@@ -159,6 +160,24 @@ button {
 
 button:hover {
   background: #1d4ed8;
+}
+
+.secondary-button {
+  background: #eef4ff;
+  color: #1d4ed8;
+}
+
+.secondary-button:hover {
+  background: #dbeafe;
+}
+
+.danger-button {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.danger-button:hover {
+  background: #fecaca;
 }
 
 .button-link {
@@ -191,6 +210,13 @@ input {
   padding: 10px 12px;
 }
 
+textarea {
+  width: 100%;
+  min-width: 0;
+  resize: vertical;
+  padding: 10px 12px;
+}
+
 label {
   display: block;
   margin-bottom: 8px;
@@ -218,6 +244,87 @@ label {
   margin-top: 6px;
 }
 
+.notes-hero {
+  width: min(980px, 100%);
+}
+
+.notes-layout {
+  display: grid;
+  grid-template-columns: minmax(260px, 340px) 1fr;
+  gap: 24px;
+  margin-top: 36px;
+}
+
+.note-form,
+.notes-panel {
+  border: 1px solid #dfe5ef;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.note-form h2,
+.notes-panel h2 {
+  margin: 0 0 20px;
+}
+
+.note-form input {
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.note-form textarea {
+  margin-bottom: 16px;
+}
+
+.notes-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.notes-list {
+  display: grid;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.note-card {
+  border: 1px solid #dfe5ef;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.note-card h3 {
+  margin: 0 0 8px;
+}
+
+.note-card p {
+  margin: 0 0 16px;
+  color: #526179;
+  line-height: 1.5;
+}
+
+.muted {
+  color: #64748b;
+}
+
+.error-message {
+  border-radius: 8px;
+  background: #fee2e2;
+  color: #991b1b;
+  padding: 12px;
+}
+
+code {
+  border-radius: 6px;
+  background: #eef4ff;
+  color: #1d4ed8;
+  padding: 2px 6px;
+}
+
 @media (max-width: 560px) {
   .topbar {
     align-items: flex-start;
@@ -235,5 +342,11 @@ label {
 
   .task-form {
     display: grid;
+  }
+}
+
+@media (max-width: 800px) {
+  .notes-layout {
+    grid-template-columns: 1fr;
   }
 }

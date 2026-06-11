@@ -1,0 +1,23 @@
+[
+  {
+    "id": "02728db1-7f99-487a-9be9-70ad62549a34",
+    "title": "Nuoa Nota",
+    "content": "test nuova nota",
+    "createdAt": "2026-06-11T10:53:37.006Z",
+    "updatedAt": "2026-06-11T10:53:37.006Z"
+  },
+  {
+    "id": "1",
+    "title": "Prima nota",
+    "content": "Questa nota arriva dal backend JSON.",
+    "createdAt": "2026-06-11T00:00:00.000Z",
+    "updatedAt": "2026-06-11T00:00:00.000Z"
+  },
+  {
+    "id": "2",
+    "title": "Demo CRUD",
+    "content": "Puoi aggiungere, modificare ed eliminare note dal frontend Vue.",
+    "createdAt": "2026-06-11T00:00:00.000Z",
+    "updatedAt": "2026-06-11T00:00:00.000Z"
+  }
+]

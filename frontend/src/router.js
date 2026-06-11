@@ -1,5 +1,6 @@
 import { createRouter, createWebHistory } from "vue-router";
 import HomeView from "./views/HomeView.vue";
+import NotesView from "./views/NotesView.vue";
 import ReactiveView from "./views/ReactiveView.vue";
 import StackView from "./views/StackView.vue";
 
@@ -15,6 +16,11 @@ export const router = createRouter({
       path: "/reattivita",
       name: "reactive",
       component: ReactiveView,
+    },
+    {
+      path: "/note",
+      name: "notes",
+      component: NotesView,
     },
     {
       path: "/stack",
